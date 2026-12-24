@@ -46,6 +46,7 @@ class C_CommandContext
 {
 public:
 	bool			needsprocessing;
+    bool m_bShouldDrawBloodOverlay;
 
 	CUserCmd		cmd;
 	int				command_number;
