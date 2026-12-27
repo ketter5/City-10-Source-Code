@@ -261,6 +261,9 @@ BEGIN_DATADESC( CBasePlayer )
 
 	DEFINE_FIELD( m_StuckLast, FIELD_INTEGER ),
 
+	//Define blood splatter status
+	DEFINE_FIELD( m_bShouldDrawBloodOverlay, FIELD_BOOLEAN ),
+
 	DEFINE_FIELD( m_nButtons, FIELD_INTEGER ),
 	DEFINE_FIELD( m_afButtonLast, FIELD_INTEGER ),
 	DEFINE_FIELD( m_afButtonPressed, FIELD_INTEGER ),
