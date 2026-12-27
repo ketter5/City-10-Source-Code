@@ -584,6 +584,7 @@ CBasePlayer::CBasePlayer( )
 	m_iHealth = 0;
 	Weapon_SetLast( NULL );
 	m_bitsDamageType = 0;
+	m_bShouldDrawBloodOverlay = false;
 
 	m_bForceOrigin = false;
 	m_hVehicle = NULL;
