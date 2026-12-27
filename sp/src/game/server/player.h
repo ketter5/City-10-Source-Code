@@ -28,6 +28,7 @@
 class CCommandContext
 {
 public:
+    CNetworkVar( bool, m_bShouldDrawBloodOverlay ); // Have we been hit or have blood splatted on us?
 	CUtlVector< CUserCmd > cmds;
 
 	int				numcmds;
